@@ -1,0 +1,18 @@
+{
+  "arduino": {
+    "port": "COM3",
+    "baudrate": 9600,
+    "timeout": 1
+  },
+  "database": {
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "spotfinder"
+  },
+  "system": {
+    "poll_interval": 1,
+    "max_retry_attempts": 3,
+    "log_level": "INFO"
+  }
+}
